@@ -13,7 +13,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 
 ## Contents
 
-**Free & Open Source** — [Solidity / EVM (17)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [Multi-Language (29)](#multi-language)
+**Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [Multi-Language (28)](#multi-language)
 
 **Paid & Closed Source** — [Solidity / EVM (8)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
 
@@ -42,6 +42,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [quillai-network/qs_skills](https://github.com/quillai-network/qs_skills) | QuillAI security audit skills |
 | [TarasBrilian/gebug-audit](https://github.com/TarasBrilian/gebug-audit) | EVM audit workflow for Claude Code with AI-driven findings and Foundry PoC validation |
 | [zerocoolailabs/ZeroSkills](https://github.com/zerocoolailabs/ZeroSkills) | Vulnerability detector skill |
+| [ZealynxSecurity/krait](https://github.com/ZealynxSecurity/krait) | AI-assisted Solidity audit methodology for Claude Code |
 
 ### Vyper
 
@@ -113,7 +114,6 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) | AI-assisted bug-bounty hunting |
 | [slvDev/weasel](https://github.com/slvDev/weasel) | Solidity static analyzer you can talk to |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | Security dev & testing skills from Trail of Bits |
-| [ZealynxSecurity/krait](https://github.com/ZealynxSecurity/krait) | AI-first smart-contract auditor |
 
 </details>
 
