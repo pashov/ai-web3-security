@@ -88,8 +88,8 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 
 | Tool | What it does |
 |------|--------------|
-| [itsolaph/cairo-pocsmith](https://github.com/itsolaph/cairo-pocsmith) | Cairo audit skill that reports only bugs it exploits with an snforge PoC |
-| [keep-starknet-strange/cairo-auditor](https://github.com/keep-starknet-strange/starknet-skills/tree/main/cairo-auditor) | Cairo/Starknet security review skill |
+| [keep-starknet-strange/starknet-skills](https://github.com/keep-starknet-strange/starknet-skills/tree/main/cairo-auditor) | cairo-auditor: Cairo/Starknet security review skill |
+| [itsolaph/cairo-pocsmith](https://github.com/itsolaph/cairo-pocsmith) | Cairo audit skill that confirms each finding with a passing snforge exploit test |
 
 ### Multi-Language
 
