@@ -9,11 +9,11 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 - 💼 **Want a managed platform or service?** → [Paid & Closed Source](#paid--closed-source)
 - 🔤 **Looking for your language?** → jump straight from the Contents below.
 
-![tools](https://img.shields.io/badge/tools-100-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
+![tools](https://img.shields.io/badge/tools-102-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
 
 ## Contents
 
-**Free & Open Source** — [Solidity / EVM (17)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (29)](#multi-language)
+**Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (30)](#multi-language)
 
 **Paid & Closed Source** — [Solidity / EVM (8)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
 
@@ -37,6 +37,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [GPTScan](https://github.com/GPTScan/GPTScan) | GPT + static analysis to catch logic bugs |
 | [kadenzipfel/scv-scan](https://github.com/kadenzipfel/scv-scan) | Scans for common contract vulnerabilities |
 | [Kann AI](https://github.com/Kann-Audits/model-alpha) | Web3 Security Model for Solidity Auditing |
+| [KhomDev/priorart](https://github.com/KhomDev/priorart) | Checks findings against prior audits, scope and known issues |
 | [melanke/defi-spec-driven](https://github.com/melanke/defi-builder-skills/tree/main/plugins/defi-spec-driven) | DeFi protocol design with threat-modeling |
 | [monad-developers/ultrafuzz](https://github.com/monad-developers/ultrafuzz) | Agentic Solidity fuzzing and threat-hunting orchestrator with local dashboard and report |
 | [quillai-network/qs_skills](https://github.com/quillai-network/qs_skills) | QuillAI security audit skills |
@@ -94,7 +95,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 ### Multi-Language
 
 <details>
-<summary><b>29 tools</b> — click to expand</summary>
+<summary><b>30 tools</b> — click to expand</summary>
 
 | Tool | What it does |
 |------|--------------|
@@ -115,6 +116,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [itsdarktoday/auditcode](https://github.com/itsdarktoday/auditcode) | Autonomous multi-agent audit harness with static tools and Foundry PoCs |
 | [J4X-Security/K.I.T](https://github.com/J4X-Security/K.I.T) | Reports already-known findings |
 | [JoranHonig/grimoire](https://github.com/JoranHonig/grimoire) | Co-auditor skill that pairs with you |
+| [KhomDev/realism-gate](https://github.com/KhomDev/realism-gate) | Checks exploit PoC tests and report claims before submission |
 | [konstantinvelev/AI](https://github.com/konstantinvelev/AI) | Collection of Claude Code security skills |
 | [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) | Orchestrates AI agents to find real vulnerabilities in code |
 | [marchev/claudit](https://github.com/marchev/claudit) | Security findings reporting skill |
