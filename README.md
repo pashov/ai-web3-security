@@ -4,6 +4,8 @@
 
 A curated list of AI tools for smart-contract security. Built and maintained by [pashov.com](https://pashov.com).
 
+[Chain.Love](https://chain.love/) is an open-source directory for discovering and comparing RPC providers, indexers, explorers, bridges, wallets and other Web3 infrastructure services across networks.
+
 **How to choose:**
 - 🛠️ **Want something you install and run yourself?** → [Free & Open Source](#free--open-source)
 - 💼 **Want a managed platform or service?** → [Paid & Closed Source](#paid--closed-source)
