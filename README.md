@@ -144,6 +144,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [Firepan](https://firepan.com/) | Security orchestration platform |
 | [Octane](https://www.octane.security/) | AI security engineer for Solidity/EVM |
 | [One Dollar Audit](https://www.onedollaraudit.com/) | AI Solidity audit report for a flat $1 |
+| [QuillShield](https://shield.quillaudits.com/) | AI Solidity auditor with proofs of concept and a check on every pull request |
 | [Solarizer](https://solarizer.io/) | AI security engine |
 | [SolidityScan](https://solidityscan.com/) | Smart-contract scanning tool |
 | [Veritas Protocol](https://www.veritasprotocol.com/) | AI security protocol |
