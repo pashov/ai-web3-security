@@ -128,7 +128,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) | AI-assisted bug-bounty hunting |
 | [slvDev/weasel](https://github.com/slvDev/weasel) | Solidity static analyzer you can talk to |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | Security dev & testing skills from Trail of Bits |
-| [v1ktorrr0x/triage-report](https://github.com/v1ktorrr0x/triage-report) | Checks a bug-bounty report's evidence and submission readiness before you file it |
+| [v1ktorrr0x/triage-report](https://github.com/v1ktorrr0x/triage-report) | Checks bug-bounty reports for evidence gaps before you submit |
 | [ZealynxSecurity/krait](https://github.com/ZealynxSecurity/krait) | AI-first smart-contract auditor |
 
 </details>
