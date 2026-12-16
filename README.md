@@ -9,11 +9,11 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 - 💼 **Want a managed platform or service?** → [Paid & Closed Source](#paid--closed-source)
 - 🔤 **Looking for your language?** → jump straight from the Contents below.
 
-![tools](https://img.shields.io/badge/tools-103-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
+![tools](https://img.shields.io/badge/tools-104-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
 
 ## Contents
 
-**Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (31)](#multi-language)
+**Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (8)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (31)](#multi-language)
 
 **Paid & Closed Source** — [Solidity / EVM (8)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
 
@@ -55,6 +55,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 
 | Tool | What it does |
 |------|--------------|
+| [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) | Read-only Solana token risk MCP server: price, liquidity, mint and freeze authority, LP locked, top-holder share and RugCheck score for a ticker or mint address |
 | [0xCyrildev/dot](https://github.com/0xCyrildev/dot) | Agentic Solana upgrade blast-radius analysis from CPI traces, not source |
 | [ChrisRanAn1/solana-spear-oss](https://github.com/ChrisRanAn1/solana-spear-oss) | 8 parallel agent python harness including judge, automatic merge result |
 | [Frankcastleauditor/safe-solana-builder](https://github.com/Frankcastleauditor/safe-solana-builder) | Secure Rust/Solana development guardrails |
