@@ -9,13 +9,13 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 - 💼 **Want a managed platform or service?** → [Paid & Closed Source](#paid--closed-source)
 - 🔤 **Looking for your language?** → jump straight from the Contents below.
 
-![tools](https://img.shields.io/badge/tools-103-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
+![tools](https://img.shields.io/badge/tools-104-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
 
 ## Contents
 
 **Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (31)](#multi-language)
 
-**Paid & Closed Source** — [Solidity / EVM (8)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
+**Paid & Closed Source** — [Solidity / EVM (9)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
 
 ---
 
@@ -145,6 +145,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [Firepan](https://firepan.com/) | Security orchestration platform |
 | [Octane](https://www.octane.security/) | AI security engineer for Solidity/EVM |
 | [One Dollar Audit](https://www.onedollaraudit.com/) | AI Solidity audit report for a flat $1 |
+| [QuillShield](https://shield.quillaudits.com/) | AI Solidity auditor with PoCs and pull request checks |
 | [Solarizer](https://solarizer.io/) | AI security engine |
 | [SolidityScan](https://solidityscan.com/) | Smart-contract scanning tool |
 | [Veritas Protocol](https://www.veritasprotocol.com/) | AI security protocol |
