@@ -9,11 +9,11 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 - 💼 **Want a managed platform or service?** → [Paid & Closed Source](#paid--closed-source)
 - 🔤 **Looking for your language?** → jump straight from the Contents below.
 
-![tools](https://img.shields.io/badge/tools-104-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
+![tools](https://img.shields.io/badge/tools-105-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
 
 ## Contents
 
-**Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (31)](#multi-language)
+**Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (32)](#multi-language)
 
 **Paid & Closed Source** — [Solidity / EVM (9)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
 
@@ -95,7 +95,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 ### Multi-Language
 
 <details>
-<summary><b>31 tools</b> — click to expand</summary>
+<summary><b>32 tools</b> — click to expand</summary>
 
 | Tool | What it does |
 |------|--------------|
@@ -104,6 +104,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [33Audits/cca-audit-agent](https://github.com/33Audits/cca-audit-agent) | Uniswap CCA audit agent |
 | [adshao/flounder](https://github.com/adshao/flounder) | Security automation for target prep, audit, exploit construction, and execution proof |
 | [aeonfun/aeon](https://github.com/aeonfun/aeon) | Agent framework with sc-audit (invariant-first Solidity audits, fuzz proofs) and vuln-scanner |
+| [akinsanmi60/iranti](https://github.com/akinsanmi60/iranti) | Bug hunting against 142 cited real-world incidents; findings need a passing exploit test |
 | [bountyoperator/bounty-operator](https://github.com/bountyoperator/bounty-operator) | Pre-submission review skills and MCP server for bounty reports |
 | [BradMoonUESTC/finite-monkey-engine](https://github.com/BradMoonUESTC/finite-monkey-engine) | AI engine for smart-contract audits |
 | [digger-determsec/digger](https://github.com/digger-determsec/digger) | Evidence-gated multi-language smart-contract analyzer |
