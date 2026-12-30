@@ -9,13 +9,13 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 - 💼 **Want a managed platform or service?** → [Paid & Closed Source](#paid--closed-source)
 - 🔤 **Looking for your language?** → jump straight from the Contents below.
 
-![tools](https://img.shields.io/badge/tools-106-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
+![tools](https://img.shields.io/badge/tools-107-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) &nbsp; ⭐ = featured pick
 
 ## Contents
 
 **Free & Open Source** — [Solidity / EVM (18)](#solidity--evm) · [Vyper (2)](#vyper) · [Rust / Solana (7)](#rust--solana) · [Move/Sui (5)](#movesui) · [ZK / Circom (1)](#zk--circom) · [NEAR (1)](#near) · [Cairo / Starknet (2)](#cairo--starknet) · [Multi-Language (32)](#multi-language)
 
-**Paid & Closed Source** — [Solidity / EVM (10)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (26)](#multi-language-1)
+**Paid & Closed Source** — [Solidity / EVM (10)](#solidity--evm-1) · [Rust / Solana (2)](#rust--solana-1) · [Multi-Language (27)](#multi-language-1)
 
 ---
 
@@ -163,7 +163,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 ### Multi-Language
 
 <details>
-<summary><b>26 tools</b> — click to expand</summary>
+<summary><b>27 tools</b> — click to expand</summary>
 
 | Tool | What it does |
 |------|--------------|
@@ -179,6 +179,7 @@ A curated list of AI tools for smart-contract security. Built and maintained by 
 | [Critikalai](https://www.critikalai.com/) | AI security analysis |
 | [GregoAI](https://grego.ai/) | AI security platform |
 | [Guardix](https://guardix.io/) | AI-powered audits |
+| [Hackerbane Aegis](https://hackerbane.com/aegis) | AI audit engine with Lean 4 formal verification |
 | [Hakira](https://www.hakira.io/) | AI security platform |
 | [Kritt.ai](https://kritt.ai/#about) | AI security built for blockchains |
 | [Nethermind AuditAgent](https://auditagent.nethermind.io/) | AI audit agent from Nethermind |
